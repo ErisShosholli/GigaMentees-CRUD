@@ -39,20 +39,3 @@ python app.py
 docker compose down           # stop the container, keep data
 docker compose down -v        # also wipe the data volume (fresh start)
 ```
-
-## What you need to implement
-
-Open `app.py`. All functions marked `NotImplementedError` are yours.
-
-For **Level 1**: fill in the four CRUD functions and `run_menu()`.
-
-For **Level 2**: see the hints at the bottom of `app.py` and the brief.
-
-## Your submission README
-
-Before submitting, **replace this README** with one that covers:
-
-1. Setup steps (you can keep the ones above).
-2. How to run the app.
-3. Which level you completed (Level 1 only, or Level 1 + Level 2).
-4. A short "What was hard" section — 3 to 5 honest sentences.
